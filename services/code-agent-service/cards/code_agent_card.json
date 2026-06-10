@@ -1,0 +1,11 @@
+{
+  "name": "code_agent",
+  "description": "Generates and executes Python code for analytics and visualization",
+  "skills": [
+    "python_generation",
+    "data_visualization",
+    "chart_creation",
+    "data_processing"
+  ],
+  "endpoint": "http://localhost:8003/execute"
+}

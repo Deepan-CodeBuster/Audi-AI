@@ -1,0 +1,12 @@
+{
+  "name": "kpi_agent",
+  "description": "Audit KPI calculation specialist",
+  "skills": [
+    "audit_completion_rate",
+    "average_audit_score",
+    "critical_findings",
+    "open_findings",
+    "audit_metrics"
+  ],
+  "endpoint": "http://localhost:8002/execute"
+}

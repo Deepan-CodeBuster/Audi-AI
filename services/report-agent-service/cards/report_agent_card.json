@@ -1,0 +1,11 @@
+{
+  "name": "report_agent",
+  "description": "Aggregates outputs from all agents and creates final reports",
+  "skills": [
+    "report_generation",
+    "audit_summary",
+    "executive_summary",
+    "insight_generation"
+  ],
+  "endpoint": "http://localhost:8005/execute"
+}

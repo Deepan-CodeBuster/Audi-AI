@@ -1,0 +1,15 @@
+{
+  "name":"sql_agent",
+
+  "description":
+  "Natural language to SQL specialist",
+
+  "skills":[
+    "sql_generation",
+    "database_query",
+    "audit_retrieval"
+  ],
+
+  "endpoint":
+  "http://localhost:8001/execute"
+}

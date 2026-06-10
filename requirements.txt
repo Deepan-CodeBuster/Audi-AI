@@ -1,0 +1,15 @@
+beeai-framework
+google-genai
+python-dotenv
+matplotlib
+pandas 
+faker
+supabase
+
+fastapi
+uvicorn
+psycopg2-binary
+pydantic
+google-generativeai
+
+requests
